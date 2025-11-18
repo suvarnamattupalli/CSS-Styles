@@ -1,0 +1,89 @@
+<html>
+    <head>
+        <title>Pseudo Class Selectors</title>
+    </head>
+    <style>
+        input[type="text"]{
+            width: 250;
+            font-size:20px;
+            font-family:cursive
+        }
+        input[type=checkbox]{
+            width:20px;
+            height:20px;
+            accent-color:darkorange
+        }
+        .button{
+            background-color: chocolate;
+            width: 250px;
+            border-radius:10px
+        }
+        .button:hover{
+            background-color:navajowhite;
+            cursor: pointer;
+        }
+        input:focus{
+            background-color: rgb(117, 177, 227);
+           /* outline:none;*/
+        }
+        textarea:focus{
+            background-color: rgb(227, 117, 216);
+            font-family:cursive
+        }  
+        p:first-letter{
+            font-size:30px;
+            color:mediumvioletred
+        } 
+        li:last-child{
+            color:green;
+            font-weight:bolder
+        } 
+        li:nth-child(odd){
+            color:royalblue;
+            font-weight:bolder
+        }
+        li:nth-child(3n){
+            color:royalblue;
+            font-weight:bolder
+        }
+       a:link{
+            color:rgb(198, 52, 54);
+            text-decoration:none;
+        }
+        a:visited{
+            color:khaki;
+        }
+        a:active{
+            color:indianred;
+        }
+    </style>
+    <body>
+        <h1>Pseudo Class Selectors</h1>
+        <span>Enter Text: </span>
+        <input type="text"><br><br>
+        <textarea placeholder="Hie!!!!" required></textarea>
+
+        <button class="button" >Click to SUBMIT</button>
+
+        <p>Paragraph1</p>
+
+        <ul>
+            <li>List1</li>
+            <li>List2</li>
+            <li>List3</li>
+            <li>List4</li>
+        </ul>
+
+        <input type="checkbox" placeholder="Focus to see the effect">
+        <span>Java</span><br><br>
+        <input type="checkbox" placeholder="Focus to see the effect">
+        <span>HTML</span><br><br>
+        <input type="checkbox" placeholder="Focus to see the effect">
+        <span>CSS</span><br><br>
+        <input type="checkbox" placeholder="Focus to see the effect">
+        <span>JavaScript</span><br><br>
+
+        <a href="https://www.youtube.com/" target="_blank">Click here</a>
+        <a href="./combinator.html" target="_blank">Click here to go to Combinator page</a>
+    </body>
+</html>

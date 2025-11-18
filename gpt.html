@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Combinators with Header Tag</title>
+  <style>
+    /* 1️⃣ Descendant combinator (space): header inside a div */
+    section{
+      background-color: lightblue;
+      padding: 10px;
+    }
+
+    /* 2️⃣ Child combinator (>): header is a direct child of section */
+    section > header {
+      background-color: lightgreen;
+      padding: 10px;
+    }
+
+    /* 3️⃣ Adjacent sibling combinator (+): header comes immediately after a nav */
+    nav + header {
+      background-color: orange;
+      padding: 10px;
+    }
+
+    /* 4️⃣ General sibling combinator (~): header comes after an article (not necessarily immediately) */
+    article ~ header {
+      background-color: lightcoral;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <header>
+      <h2>Header inside a div (Descendant combinator)</h2>
+    </header>
+  </div>
+
+  <section>
+    <header>
+      <h2>Header as a direct child of section (Child combinator)</h2>
+    </header>
+    <div>
+      <header>
+        <h2>Header not directly under section (won’t match)</h2>
+      </header>
+    </div>
+  </section>
+
+  <nav>Navigation Bar</nav>
+  <header>
+    <h2>Header right after nav (Adjacent sibling combinator)</h2>
+  </header>
+
+  <article>Some article content</article>
+  <div>Some div between</div>
+  <header>
+    <h2>Header after article (General sibling combinator)</h2>
+  </header>
+
+</body>
+</html>

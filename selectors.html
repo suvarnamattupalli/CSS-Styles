@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>Selectors</title>
+        <style>
+            p{
+                color:purple;
+                font-weight:bold
+            }
+            #para1{
+                color:forestgreen
+            }
+            .para2{
+                color:crimson
+            }
+            *{
+                background-color:plum
+            }
+            h1,h3{
+                color:whitesmoke;
+                font-family:cursive;
+                background-color: skyblue;
+                width: 250px;
+            }
+        </style>
+    </head>
+    <body>
+        <span><h1>Selectors</h1></span>
+        <p>To apply style to particular element.</p>
+        <p>Types of Selectors</p>
+        <ol>
+            <li>simple sel - element/tag based sel</li>
+            <li>combinator sel</li>
+            <li>pseudo class</li>
+            <li>pseudo elements sel</li>
+            <li>attribute selectors</li>
+        </ol>
+        <h1>Simple Selector</h1>
+        <ul>
+            <li>id - # - id name is unique name/value</li>
+            <li>class - . - class name can used for multiple elements</li>
+            <li>universal - * - automatically, whole web page get updates.</li>
+            <li>element</li>
+        </ul> 
+        <p style="font-weight: 900;">Priority Order - id class element</p>
+        <h3>Example:</h3>
+        <p id="para1">I am para1 - id sel</p>
+        <p class="para2">I am para2 - class sel</p>
+        <p>I am para3</p>
+        <p class="para2">I am para4 - class sel</p>
+        <b style="background-color: brown;">bold</b>
+    </body>
+</html>

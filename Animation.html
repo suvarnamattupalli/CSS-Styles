@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .animation{
+            border:1px solid black;
+            background: black;
+            width:500px;
+            height:500px;
+        }
+        .image{
+            width:70px;
+            height:70px;
+            animation: pulse 2s linear infinite;
+        }
+        @keyframes MoveLeft
+        {
+            0%
+            {
+                transform:translateX(0)
+            }
+            50%
+            {
+                transform:translateX(50px)
+            }
+            75%
+            {
+                transform: translateY(75px)
+            }
+            100%
+            {
+                transform:translateX(100px)
+            }
+        }
+        @keyframes RotateStar
+        {
+            0%
+            {
+                transform:rotate(0deg)
+            }
+            100%
+            {
+                transform: rotate(360deg)
+            }
+        }
+        @keyframes pulse
+        {
+            50%
+            {
+                opacity:0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="animation">
+        <img src="./star_img-removebg-preview.png" class="image">
+    </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <title>Psuedo Element</title>
+    <style>
+        .para::first-letter {
+            font-size: 250px;
+            color: blueviolet
+        }
+        .two::before{
+            content:"Hie!";
+            font-size: 50px;
+        }
+        .two::selection{
+            background-color: red;
+            color:khaki
+        }
+        .three::after{
+            content:"Bye..!";
+            font-size: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Pseudo Element Selector</h1>
+    <p>selector::pseudo-element{property:value}</p>
+    <p>We apply style to these pseudo elements, where selector means class name.</p>
+    <ol>
+        <li>first-letter</li>
+        <li>first-line</li>
+        <li>before</li>
+        <li>after</li>
+        <li>selection</li>
+    </ol>
+    <p class="para">Suvarna</p>
+    <p class="two">If header file is included within quotations then the file will be searched or path
+        of the file can be specified which may be located in any directory but if the header file is
+        included within then the file will be searched only in the include directory.</p>
+    <p class="three">If header file is included within quotations then the file will be searched or path
+        of the file can be specified which may be located in any directory but if the header file is
+        included within then the file will be searched only in the include directory.</p>
+    <p class="two">If header file is included within quotations then the file will be searched or path
+        of the file can be specified which may be located in any directory but if the header file is
+        included within then the file will be searched only in the include directory.</p>
+</body>
+
+</html>

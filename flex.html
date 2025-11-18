@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        .main{
+            background-color: lightgrey;
+            padding:10px;
+            /* display:flex;
+            flex-direction:row;
+            justify-content:space-around;  */
+            /* align-items:flex-start; */
+            justify-content:space-around;
+            display:flex;
+            flex-wrap:wrap;
+            /* height:1000px; */
+
+        }
+        .one{
+            background-color: lightcoral;
+            padding:10px;
+            color:aqua;
+            border-radius: 10px;
+            width:40px;
+            height:40px;
+            box-shadow: 2px 2px 5px grey;
+        }
+        .two{
+            background-color: lightblue;
+            padding:10px;
+            color:navy;
+            border-radius: 10px;
+            width:40px;
+            height:40px;
+            box-shadow: 2px 2px 5px grey;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex</h1>
+    <div class="main">
+        <div class="one">Div1</div>
+        <div class="two">Div2</div>
+        <div class="one">Div3</div>
+        <div class="two">Div4</div>
+    </div>
+</body>
+</html>

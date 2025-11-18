@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions</title>
+    <style>
+        /* .first_divider{
+            background-color: brown;
+            border:1px solid black;
+            width:300px;
+            height:100px;
+            position: absolute;
+            right:7px;
+            bottom:7px;
+        } */
+         .Main_Divider{
+            border:5px dotted;
+            height:1800px;
+            background-image:url(./wallpaperflare.com_wallpaper.jpg);
+            background-repeat:repeat-y;
+            background-size:contain;
+         }
+         .first_divider{
+            background-color: brown;
+            border:1px solid black;
+            width:300px;
+            height:100px;
+            position: relative;
+            left:7px;
+            top:7px;
+        }
+        .second_divider{
+            background-color: gold;
+            border:1px solid black;
+            width:300px;
+            height:100px;
+            /* position:static; 
+            top:40px; */
+            position:fixed;
+            right:7px;
+            bottom:7px;
+        }
+        .third_container{
+            background-color: blueviolet;
+            border:1px solid black;
+            width:300px;
+            height:100px;
+            position:sticky;
+            left:450px;
+            top:0px;
+        }
+        .fourth_container{
+            background-color: coral;
+            border:1px solid black;
+            width:300px;
+            height:100px;
+            position:absolute;
+            left:450px;
+            bottom:1px;
+        }
+        h1+p{
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1>Positions</h1> -->
+    <div class ="Main_Divider">
+        <div class="first_divider">
+            <h3>relative</h3>
+        </div>
+        <div class="second_divider">fixed</div>
+        <div class="third_container">sticky</div>
+        <div class="fourth_container">absolute</div>
+    </div>
+    <h1>Positions in CSS</h1>
+    <p>position: static | relative | absolute | fixed | sticky;</p>
+    <p>static - cannot apply (top bottom left right)</p>
+    <p>relative - apply from the div</p>
+    <p>absolute - apply from start of the div(overrides)</p>
+    <p>fixed - will be in same position even elements in screen changes(scrolls)</p>
+    <p>sticky - go to one place and then get fix</p>
+    <h1>Background Image</h1>
+    <p>background-image: url(image path);</p>
+    <p>background-repeat: repeat | repeat-x | repeat-y | no-repeat;</p>
+    <p>background-size: cover(according to size we mention) | contain(acc to screen & img) | width height;</p>
+    <p>background-attachment:scroll</p>
+    <h1>Font</h1>
+    <p>Apply on text</p>
+    <p>text-decoration: none to remove underline for link</p>
+    <p>font-family</p>
+    <p>text- transform: capitalize - 1st letter | uppercase</p>
+    <p>font-size</p>
+    <P>font-weight</P>
+
+</body>
+</html>
